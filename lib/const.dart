@@ -1,0 +1,9 @@
+const avatar1="https://cdn-icons-png.freepik.com/512/11696/11696180.png";
+const avatar2="https://cdn-icons-png.flaticon.com/512/7060/7060354.png";
+const avatar3="https://www.shareicon.net/data/512x512/2016/07/26/802005_man_512x512.png";
+const avatar4="https://cdn-icons-png.freepik.com/512/168/168893.png";
+const avatar5="https://www.shareicon.net/data/512x512/2016/07/26/802031_user_512x512.png";
+const avatar6="https://www.pngall.com/wp-content/uploads/12/Avatar-Profile-Vector-PNG-File.png";
+const avatar7="https://static.vecteezy.com/system/resources/previews/011/675/366/original/man-avatar-image-for-profile-png.png";
+const avatar8="https://cdn1.iconfinder.com/data/icons/education-and-school-subject-2/64/teacher_male_man-1024.png";
+const avatar9="https://www.pngrepo.com/png/64213/180/avatar.png";
